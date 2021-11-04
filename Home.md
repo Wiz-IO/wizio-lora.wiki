@@ -2,7 +2,7 @@
 
 # Boards
 
-* Comet LoRa
+* Comet LoRa SAMR
 * Seeed LoRa E5
 
 # Uploaders
